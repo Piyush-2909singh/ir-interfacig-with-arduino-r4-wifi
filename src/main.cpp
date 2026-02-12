@@ -16,7 +16,7 @@ void loop() {
     {
         Serial.println("IR Sensor: Obstacle Detected");
     }
-    delay(5000);
+    delay(1000);
 }
 // write your code here
 }
