@@ -9,5 +9,8 @@ void setup() {
 void loop() {
     int state =digitalRead(irPin);
     if(state == HIGH)
+    {
+        Serial.println("IR Sensor: No Obstacle");
+    }
 // write your code here
 }
