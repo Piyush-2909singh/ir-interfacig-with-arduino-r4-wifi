@@ -8,15 +8,7 @@ void setup() {
 
 void loop() {
     int state =digitalRead(irPin);
-    if(state == HIGH)
-    {
-        Serial.println("IR Sensor: No Obstacle");
-    }
-    else
-    {
-        Serial.println("IR Sensor: Obstacle Detected");
-    }
-    delay(5000);
+   
 }
 // write your code here
 }
