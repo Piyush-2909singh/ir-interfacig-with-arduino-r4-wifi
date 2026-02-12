@@ -18,5 +18,3 @@ void loop() {
     }
     delay(1000);
 }
-// write your code here
-}
