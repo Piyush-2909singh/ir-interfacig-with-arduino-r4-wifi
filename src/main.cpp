@@ -7,5 +7,7 @@ void setup() {
 }
 
 void loop() {
+    int state =digitalRead(irPin);
+    if(state == HIGH)
 // write your code here
 }
