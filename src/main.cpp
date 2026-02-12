@@ -12,5 +12,9 @@ void loop() {
     {
         Serial.println("IR Sensor: No Obstacle");
     }
+    else
+    {
+        Serial.println("IR Sensor: Obstacle Detected");
+    }
 // write your code here
 }
